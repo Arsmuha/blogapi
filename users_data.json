@@ -1,0 +1,21 @@
+{
+  "users": {
+    "1": {
+      "id": 1,
+      "email": "test@mail.ru",
+      "login": "testuser",
+      "password": "123456",
+      "createdAt": "2025-10-30T12:31:27.040324",
+      "updatedAt": "2025-10-30T12:31:27.040324"
+    },
+    "2": {
+      "id": 2,
+      "email": "dg@mail.ru",
+      "login": "ggg",
+      "password": "ффффффффф",
+      "createdAt": "2025-10-30T12:32:03.622495",
+      "updatedAt": "2025-10-30T12:32:03.622495"
+    }
+  },
+  "next_user_id": 3
+}

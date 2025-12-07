@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+
+{% block title %}Создать пост - Мой Блог{% endblock %}
+
+{% block content %}
+    <h1>✍️ Создать новый пост</h1>
+
+    {% if error %}
+    <div style="background: #ffebee; color: #c62828; padding: 1rem; border-radius: 5px; margin-bottom: 1rem;">
+        ❌ {{ error }}
+    </div>
+    {% endif %}
+
+    <div class="post">
+        <form action="/posts/create" method="post">
+            <div class="form-group">
+                <label for="authorId">Автор:</label>
+                <select id="authorId" name="authorId" required>
+                    <option value="">Выберите автора</option>
+                    {% for user in users %}
+                    <option value="{{ user.id }}">{{ user.login }} (ID: {{ user.id }}) - {{ user.email }}</option>
+                    {% endfor %}
+                </select>
+                <small>Выберите существующего пользователя или <a href="/users/create">создайте нового</a></small>
+            </div>
+
+            <div class="form-group">
+                <label for="title">Заголовок поста:</label>
+                <input type="text" id="title" name="title" required
+                       placeholder="Введите заголовок" minlength="3" maxlength="100">
+                <small>Минимум 3 символа, максимум 100</small>
+            </div>
+
+            <div class="form-group">
+                <label for="content">Текст поста:</label>
+                <textarea id="content" name="content" required
+                          placeholder="Напишите содержание поста..." minlength="10"></textarea>
+                <small>Минимум 10 символов</small>
+            </div>
+
+            <div class="actions">
+                <button type="submit" class="btn btn-success">📝 Создать пост</button>
+                <a href="/" class="btn">❌ Отмена</a>
+            </div>
+        </form>
+    </div>
+{% endblock %}

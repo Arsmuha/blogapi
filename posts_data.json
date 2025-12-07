@@ -1,0 +1,15 @@
+{
+  "posts": {
+    "1": {
+      "id": 1,
+      "authorId": 1,
+      "title": "ффф",
+      "content": "ффффффффффф",
+      "createdAt": "2025-10-30T12:31:48.304007",
+      "updatedAt": "2025-10-30T12:31:48.304007",
+      "likes": 2,
+      "dislikes": 0
+    }
+  },
+  "next_post_id": 2
+}
